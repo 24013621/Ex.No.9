@@ -45,11 +45,21 @@ No original video was attached. This report therefore uses an illustrative mount
 
 ## Generated Video Sample
 
-[Play or download the five-second detailed-prompt video](ex9_detailed_prompt_video.mp4)
+
+https://github.com/user-attachments/assets/8ed75167-bf6d-4ad0-bfd7-54b7501e5038
+
+
+
+
+
+
+
+
+
+## Preview of Video Sample
 
 ![Preview frame from the detailed-prompt video](https://private-us-east-1.manuscdn.com/sessionFile/JO0cOSFs9vJRV4FnJY0aWx/sandbox/814e4jlZ4lfvblzS2Av9ya-images_1796724557307_na1fn_L2hvbWUvdWJ1bnR1L0V4OV9HaXRIdWJfU3VibWlzc2lvbi9leDlfdmlkZW9fcHJldmlldw.png?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9wcml2YXRlLXVzLWVhc3QtMS5tYW51c2Nkbi5jb20vc2Vzc2lvbkZpbGUvSk8wY09TRnM5dkpSVjRGbkpZMGFXeC9zYW5kYm94LzgxNGU0amxaNGxmdmJselMyQXY5eWEtaW1hZ2VzXzE3OTY3MjQ1NTczMDdfbmExZm5fTDJodmJXVXZkV0oxYm5SMUwwVjRPVjlIYVhSSWRXSmZVM1ZpYldsemMybHZiaTlsZURsZmRtbGtaVzlmY0hKbGRtbGxkdy5wbmciLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg3NjE2MDB9fX1dfQ__&Key-Pair-Id=K2QY5QTL8JSY6C&Signature=MEQCIBB3a~of2vsvvKneVU8oR924-vmIBx7ISWO5aBEfu7ycAiBvtU0MgBVnaaVRGyfeHA0l~Zsmx2wSm32JVqBjjI-zlA__)
 
-**Video properties:** 5.17 seconds, 1344 × 768 pixels, 24 fps, landscape, generated without audio.
 
 ## Comparison Report
 
